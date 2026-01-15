@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+
+
+}
+
+/* Header Anfang*/
+.logo {
+    height: 80px;
+    width: 200px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    height: 64px;
+    color: black;
+    padding: 0px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding-right: 50px;
+    padding-left: 50px;
+    margin-bottom: 50px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: none;
+    font-size: 16px;
+    margin: 0px;
+    font-family: "Raleway", sans-serif;
+    text-decoration: none;
+    gap: 12px;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav :hover {
+    text-decoration: underline;
+    color: #008000;
+}
+
+/* Header Ende*/
+/* Französische Croissants section Anfang*/
+.main-jpg {
+    width: 350px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+.section-main {
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    gap: 24px;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+.first-p {
+    font-size: 16px;
+    padding-bottom: 30px;
+    padding-top: 0px;
+
+}
+
+.second-p {
+    padding: 0px;
+}
+
+.button {
+    color: white;
+    background-color: #008000;
+    width: 160px;
+    height: 40px;
+    font-size: 16px;
+}
+
+/* Französische Croissants section Ende*/
+/* Lust auf was neues section*/
+.section-second {
+    background-color: #EFEFEF;
+    display: flex;
+    flex-direction: row;
+}
+h2 {
+    display: flex;
+    justify-content: center;
+}
+.rezept-bilder {
+    border-radius: 8px;
+    width: 170px;
+    height: 170px;
+    
+}
+.Lustaufneuesdiv {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    
+}
+.lustaufneuesh2 {
+    background-color: #EFEFEF;
+    margin: 0;
+}
+/* Lust auf was neues section Ende*/
+/* Section Pfanne vs. Wok - Was ist besser?*/
+.Pfannewoksection {
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    gap: 24px;
+    padding-bottom:80px ;
+}
+.textwokpfanne {
+    flex-wrap: wrap;
+    text-align: center;
+}
+.wokimg {
+    border-radius: 8px;
+    width: 170px;
+    height: 170px;
+    
+}
+.footer {
+    background-color: #403B3B;
+    height: 200px;
+    padding-top: ;
+}
+h3 {
+    text-align: center;
+    padding-top: 20px;
+}
